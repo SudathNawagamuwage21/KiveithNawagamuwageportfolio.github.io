@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f8ff;
+  color: #333;
+  text-align: center;
+}
+
+header {
+  background: #4cafef;
+  color: white;
+  padding: 50px 20px;
+}
+
+header h1 {
+  font-size: 40px;
+}
+
+section {
+  padding: 40px 20px;
+}
+
+.about,
+.contact {
+  background: white;
+  margin: 20px;
+  border-radius: 10px;
+  padding: 30px;
+}
+
+.projects {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  width: 250px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  color: #4cafef;
+}
+
+footer {
+  background: #222;
+  color: white;
+  padding: 15px;
+  margin-top: 20px;
+}
+/* gallery page styles */
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #ff9800;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #e68900;
+}
+/* games page styles */ 
+.games {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+}
+
+.games .card {
+  background: #111;
+  color: white;
+}
+
+.games .card h3 {
+  color: #00ffcc;
+}
+
+.games .btn {
+  background: #00ffcc;
+  color: black;
+}
